@@ -1,0 +1,12 @@
+# compilados
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.zip
+build_tmp.bat
+
+# partidas guardadas del jugador
+akari_progreso*.txt
+akari_medallas.txt
+highscore.txt
